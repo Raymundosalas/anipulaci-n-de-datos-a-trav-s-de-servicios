@@ -1,0 +1,15 @@
+{
+  "name": "crud-peliculas-node",
+  "version": "1.0.0",
+  "description": "API CRUD de peliculas usando Node.js, Express y CORS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Raymundo Salas",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}
